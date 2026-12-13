@@ -1,4 +1,4 @@
-# Quiz Leaderboard System
+# Leaderboard Ranking System
 
 ## Overview
 
